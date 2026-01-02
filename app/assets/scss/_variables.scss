@@ -1,0 +1,35 @@
+// -----------------------------------------------------------------------------
+// 1. BASE PALETTE (The "What")
+// -----------------------------------------------------------------------------
+$color-black: #1a1a1a;
+$color-white: #ffffff;
+$color-grey-900: #333333;
+$color-grey-600: #666666;
+$color-grey-300: #eaeaea;
+$color-grey-100: #f9f9f9;
+
+// Primary Accent (Adjust the hex to match your specific Figma selection)
+$color-primary-purple: #7f56d9;
+$color-primary-blue: #0057ff;
+
+// -----------------------------------------------------------------------------
+// 2. SEMANTIC TOKENS (The "Where")
+// -----------------------------------------------------------------------------
+
+// Backgrounds
+$bg-main: $color-white;
+$bg-secondary: $color-grey-100; // Used for Newsletter/Footer
+$bg-accent: $color-black; // Used for dark-themed CTA blocks
+
+// Typography
+$text-main: $color-black; // Titles and important content
+$text-muted: $color-grey-600; // Dates, breadcrumbs, tags
+$text-on-dark: $color-white; // Text inside black buttons/sections
+
+// Borders & Dividers
+$border-light: $color-grey-300; // Thin lines between post items
+$border-strong: $color-black; // High-contrast button borders
+
+// Interactive
+$action-hover: $color-primary-purple;
+$action-disabled: $color-grey-300;
