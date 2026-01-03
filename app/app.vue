@@ -1,8 +1,8 @@
 <template>
   <div>
-    <NuxtPage />
+    <UApp>
+      <NuxtPage />
+    </UApp>
   </div>
 </template>
-<style lang="scss">
-@use "~/assets/scss/_variables.scss";
-</style>
+<style lang="scss"></style>
