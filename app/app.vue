@@ -1,8 +1,6 @@
 <template>
-  <div>
-    <UApp>
-      <NuxtPage />
-    </UApp>
+  <div class="color">
+    <NuxtLayout />
   </div>
 </template>
 <style lang="scss"></style>
