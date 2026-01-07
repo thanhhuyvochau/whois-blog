@@ -72,4 +72,9 @@ yarn preview
 bun run preview
 ```
 
+# UI Design
+https://www.figma.com/design/JQlxyK2jFRyjMDsFlkOIJ6/The-Blog---A-Web-Personal-Blog--Community-?node-id=614-352&p=f&t=La2semLQHeit4eQP-0
+
+# Deployment
+
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
